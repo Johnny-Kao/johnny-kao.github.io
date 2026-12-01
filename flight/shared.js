@@ -21,12 +21,7 @@ async function loadSiteData() {
     return window.__FLIGHT_ARCHIVE_DATA__;
   }
 
-  // 2. Try a session token stored after login.
-  const token = sessionStorage.getItem("flight_archive_token");
-  if (!token) {
-    throw new Error("No flight archive data and no active session.");
-  }
-
+  // 2. Load through the same-origin Worker route protected by Cloudflare Access.
   const workerUrl = (window.FLIGHT_WORKER_URL || "").replace(/\/$/, "");
   if (!workerUrl) {
     throw new Error(
@@ -35,13 +30,11 @@ async function loadSiteData() {
   }
 
   const response = await fetch(`${workerUrl}/api/data`, {
-    headers: { Authorization: `Bearer ${token}` },
+    credentials: "same-origin",
   });
 
-  if (response.status === 401) {
-    // Token has expired or is invalid — clear it so next load shows login.
-    sessionStorage.removeItem("flight_archive_token");
-    throw new Error("Session expired. Please sign in again.");
+  if (response.status === 401 || response.status === 403) {
+    throw new Error("Cloudflare Access authentication is required.");
   }
 
   if (!response.ok) {
