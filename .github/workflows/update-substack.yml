@@ -112,7 +112,7 @@ jobs:
         run: |
           set -euo pipefail
           allowed_files=(data/substack.json data/articles-archive.json index.html articles/index.html sitemap.xml data/substack-sync.json)
-          unexpected_files=$(git diff --name-only -- "${allowed_files[@]}"; git diff --name-only | grep -v -E '^(data/substack\.json|data/articles-archive\.json|index\.html|articles/index\.html|sitemap\.xml|data/substack-sync\.json)$' || true)
+          unexpected_files=$(git diff --name-only | grep -v -E '^(data/substack\.json|data/articles-archive\.json|index\.html|articles/index\.html|sitemap\.xml|data/substack-sync\.json)$' || true)
           if [ -n "$unexpected_files" ]; then
             echo "Unexpected generated changes:" >&2
             printf '%s\n' "$unexpected_files" >&2
