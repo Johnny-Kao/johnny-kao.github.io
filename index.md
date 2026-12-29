@@ -1,50 +1,52 @@
 # Johnny Kao
 
-**Private Wealth, Stewardship, and Discretion**
+**Strategy, Capital & Governance**
 
-Johnny Kao is a cross-border finance and strategy professional with experience in trust banking, strategy consulting, private wealth, digital finance, and digital assets, shaped by global markets and high-trust decision environments across Asia and Europe.
+Johnny Kao’s perspective on strategy, capital, and governance, shaped by experience across trust banking, strategy consulting, financial technology, and corporate development.
 
-> Grounded in trust-sensitive institutions, shaped by strategic work across global markets, emerging asset contexts, and private wealth environments.
+**Where Judgment and Discretion Matter**
+
+> Experience across financial institutions, technology ventures, and corporate strategy—connecting capital, governance, and cross-border decisions.
 
 ## About
 
 Trust, discretion, and global perspective have remained constant throughout.
 
-Across trust banking, strategy consulting, digital and emerging asset contexts, and CFO-office strategy, the pattern has remained consistent: navigating settings where coordination, context, and decisions carry weight beyond a single market or institution.
+Capital, governance, and strategy are not ends in themselves. Their value lies in the decisions they enable, the outcomes they produce, and the choices they preserve.
 
-These experiences point toward settings shaped by stewardship, continuity, and long-horizon thinking.
+Across financial institutions, businesses, and private wealth, the challenge is to understand what truly matters, navigate competing interests, and turn sound judgment into decisions that work in practice—and remain relevant over time.
 
 ### Experience
 
 **Trust Banking — Sumitomo Mitsui Trust Bank**
-Cross-border governance, reporting, and judgment across Tokyo, Hong Kong, and Luxembourg.
-Domains: Governance · Discretion · Cross-Border Complexity
+Strengthened cross-border governance and risk visibility across Asian and European trust-banking operations.
+Domains: Cross-Border Governance · Institutional Risk
 
 **Strategy Consulting — Boston Consulting Group**
-Strategic work across wealth management, digital transformation, and the operating models shaping financial institutions.
-Domains: Wealth Management · Digital Transformation · Strategic Judgment
+Shaped strategy and operating models for leading financial institutions across wealth management, payments, and digital transformation.
+Domains: Institutional Strategy · Wealth Management · Operating Models
 
-**Digital & Emerging Asset Contexts — WageCan / China Binary**
-Perspective across digital banking, payment infrastructure, and digital asset contexts within broader alternative asset environments.
-Domains: Platform Building · Digital Assets · Financial Infrastructure
+**Fintech & Product Leadership — WageCan / China Binary**
+Built a digital banking platform from the ground up and developed cross-border payment products, connecting technology, regulation, and commercial priorities.
+Domains: Digital Banking · Payments · Product Development
 
 **CFO-Office Strategy — Confidential Startup**
-Bringing investors, management, and cross-functional stakeholders into alignment around capital priorities and long-range decisions.
-Domains: Stakeholder Alignment · Investor Dialogue · Capital Judgment
+Partnered with the CFO on financing and board-level cross-border decisions, shaping capital priorities and strategic execution.
+Domains: Financing · Capital Allocation · Corporate Development
 
 ## Focus
 
-**Cross-Border Coordination**
-Coordinating across markets, jurisdictions, and stakeholder groups where expansion, governance, and alignment move in parallel.
+**Cross-Border Strategy**
+Cross-border decisions are shaped as much by regulation, local incentives, and institutional realities as by commercial opportunity.
 
-**Governance & Decision Support**
-Situated close to governance, reporting, and management decision processes where clarity, timing, and discretion carry weight.
+**Governance & Decision-Making**
+Governance matters most when interests diverge—clarifying who decides, who is accountable, and how difficult trade-offs are made.
 
-**Capital & Stakeholder Alignment**
-Navigating investor dialogue, stakeholder alignment, and capital priorities in long-horizon decision settings.
+**Capital & Ownership**
+Capital allocation shapes more than returns. It defines priorities, control, resilience, and the choices available to owners and institutions over time.
 
-**Digital & Emerging Asset Contexts**
-Perspective across digital finance, AI-driven change, and digital asset contexts increasingly relevant to private wealth and institutional strategy.
+**Business Models & Transformation**
+The case for transformation rests on whether new business models and technologies improve an organization's economics, capabilities, and ability to deliver.
 
 ## Articles
 
